@@ -1,0 +1,58 @@
+CloudKart – Dockerized E-Commerce Application
+
+CloudKart is a simple e-commerce web application built using React, Node.js, Express, and MySQL. The application is containerized using Docker and Docker Compose.
+
+Technologies Used
+
+- React.js
+- Node.js
+- Express.js
+- MySQL
+- Docker
+- Docker Compose
+
+Project Architecture
+
+- Frontend: React application
+- Backend: Node.js and Express REST API
+- Database: MySQL
+- Containerization: Docker and Docker Compose
+
+Features
+
+- Display products from MySQL database
+- Fetch product data using REST API
+- Search products
+- Add products to shopping cart
+- Display cart count and total price
+- Run all services using Docker Compose
+
+Run Locally with Docker
+
+1. Clone the repository
+
+git clone https://github.com/kesarwanipyush45-creator/cloudkart.git
+cd cloudkart
+
+2. Create a ".env" file
+
+Add your own MySQL password:
+
+MYSQL_ROOT_PASSWORD=your_mysql_password
+
+3. Start the application
+
+docker compose up --build -d
+
+4. Open the application
+
+- Frontend: http://localhost:5173
+- Backend API: http://localhost:5000/api/products
+
+Stop the application
+
+docker compose down
+
+Author
+
+CloudKart Project
